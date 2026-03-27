@@ -1,0 +1,8 @@
+alpaca-trade-api
+coinbase-advanced-py
+ib_insync
+requests
+tweepy
+beautifulsoup4
+GitPython
+schedule

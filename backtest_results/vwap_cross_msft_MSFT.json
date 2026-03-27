@@ -1,0 +1,96 @@
+{
+  "strategy": "vwap_cross_msft",
+  "symbol": "MSFT",
+  "period": "6mo",
+  "starting_capital": 20.0,
+  "ending_capital": 19.86,
+  "pnl": -0.14,
+  "pnl_pct": -0.71,
+  "total_trades": 13,
+  "winning_trades": 1,
+  "losing_trades": 2,
+  "win_rate": 33.33,
+  "max_drawdown": 1.06,
+  "max_drawdown_pct": 5.06,
+  "sharpe": -0.15,
+  "trades": [
+    {
+      "time": "2025-10-02 16:30:00+00:00",
+      "side": "buy",
+      "price": 515.76,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-02 17:30:00+00:00",
+      "side": "buy",
+      "price": 517.38,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-02 18:30:00+00:00",
+      "side": "buy",
+      "price": 517.041,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-02 19:30:00+00:00",
+      "side": "buy",
+      "price": 515.61,
+      "amount": 2.0
+    },
+    {
+      "time": "2025-10-10 14:30:00+00:00",
+      "side": "sell",
+      "price": 516.89,
+      "amount": 20.01
+    },
+    {
+      "time": "2025-10-20 16:30:00+00:00",
+      "side": "buy",
+      "price": 517.565,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-20 17:30:00+00:00",
+      "side": "buy",
+      "price": 517.64,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-20 18:30:00+00:00",
+      "side": "sell",
+      "price": 516.345,
+      "amount": 11.97
+    },
+    {
+      "time": "2025-10-21 19:30:00+00:00",
+      "side": "buy",
+      "price": 517.74,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-22 13:30:00+00:00",
+      "side": "buy",
+      "price": 523.465,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-22 14:30:00+00:00",
+      "side": "buy",
+      "price": 522.71,
+      "amount": 6.0
+    },
+    {
+      "time": "2025-10-22 16:30:00+00:00",
+      "side": "buy",
+      "price": 520.5546,
+      "amount": 1.98
+    },
+    {
+      "time": "2025-10-31 13:30:00+00:00",
+      "side": "sell",
+      "price": 518.0,
+      "amount": 19.86
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "strategy": "breakout_aapl",
+  "symbol": "AAPL",
+  "period": "6mo",
+  "starting_capital": 20.0,
+  "ending_capital": 19.48,
+  "pnl": -0.52,
+  "pnl_pct": -2.6,
+  "total_trades": 3,
+  "winning_trades": 0,
+  "losing_trades": 1,
+  "win_rate": 0.0,
+  "max_drawdown": 1.14,
+  "max_drawdown_pct": 5.53,
+  "sharpe": -0.59,
+  "trades": [
+    {
+      "time": "2025-11-06 14:30:00+00:00",
+      "side": "buy",
+      "price": 272.82,
+      "amount": 6.0
+    },
+    {
+      "time": "2026-01-30 19:30:00+00:00",
+      "side": "buy",
+      "price": 259.91,
+      "amount": 6.0
+    },
+    {
+      "time": "2026-03-12 13:30:00+00:00",
+      "side": "sell",
+      "price": 254.67,
+      "amount": 11.48
+    }
+  ]
+}
